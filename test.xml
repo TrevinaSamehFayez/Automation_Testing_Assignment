@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test name="Login">
+        <classes>
+            <class name = "Login.LoginTests" />
+        </classes>
+    </test>
+
+    <test name="Add and Remove items">
+        <classes>
+            <class name = "AddandRemoveFromCart.AddandRemoveFromCartTests" />
+        </classes>
+    </test>
+
+    <test name="Checkout">
+        <classes>
+            <class name = "Checkout.CheckoutTests" />
+        </classes>
+    </test>
+
+</suite>
